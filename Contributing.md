@@ -18,7 +18,7 @@ If a contributor claims multiple palettes or claims a palette without making pro
 ## Filing Issues
 If you find a bug or have suggestions for improvements to a palette, please open an issue! Remember to keep communication friendly and professional -- we're all working together here!
 
-If you find a bug, create a ![reprex](https://reprex.tidyverse.org/) and include only the necessary code in your example.
+If you find a bug, create a [reprex](https://reprex.tidyverse.org/) and include only the necessary code in your example.
 
 If you have suggestions for improvements to a palette such as increasing the number of colors, being truer to the game, improving accessibility, etc., you should also open an issue -- and remember to keep things friendly, please.
 
@@ -30,7 +30,7 @@ If you would like to make a pull request, please first open an issue or assign a
 
 - Assign an open issue to yourself, or if the issue does not exist, then create it and assign it to yourself.
 - Create a separate Git branch for each PR.
-- Please follow the tidyverse ![styleguide](http://style.tidyverse.org/).
+- Please follow the tidyverse [styleguide](http://style.tidyverse.org/).
 - We use roxygent2 documentation, so if you add new docs, make sure to follow that convention, and do not directly modify any files in the `/man` folder.
 - As much as possible, use applicable test coverage. You should make sure your palette is accessible, e.g. by using the `colorblindr` package.
 - Make sure to add a new note to the `NEWS.md` file at the top that describes any user-facing changes. Make sure to include your GitHub username, and links to the issue(s) and PR(s).
